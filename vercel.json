@@ -1,6 +1,14 @@
 {
   "rewrites": [
     {
+      "source": "/media",
+      "destination": "https://admin.lance.net/api/media/lance.net"
+    },
+    {
+      "source": "/media/:path*",
+      "destination": "https://admin.lance.net/api/media/lance.net/:path*"
+    },
+    {
       "source": "/:slug",
       "destination": "https://admin.lance.net/api/forward/lance.net/:slug"
     }
